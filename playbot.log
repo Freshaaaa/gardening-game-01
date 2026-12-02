@@ -27,3 +27,7 @@ Emitted 'error' event on Server instance at:
 }
 
 Node.js v22.23.4
+[2026-12-02T11:54:23.846Z] FAIL game runs and stays playable — no state readable
+[2026-12-02T11:54:23.847Z] PASS zero JS errors during live play
+[2026-12-02T11:54:24.050Z] 
+=== 1/2 checks passed ===
