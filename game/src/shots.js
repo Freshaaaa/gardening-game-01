@@ -79,12 +79,12 @@ export function applyShot(world, name) {
     world.day = 10;
     world.season = 2;
     world.dayTimer = 38;
-    world.coins = 214;
-    world.earned = 186;
-    world.harvestedTotal = 27;
-    world.harvested = { sunflower: 9, carrot: 8, tomato: 6, pumpkin: 4 };
-    world.plantedTotal = 41;
-    world.wateredTotal = 58;
+    world.coins = 286;
+    world.earned = 258;
+    world.harvestedTotal = 36;
+    world.harvested = { sunflower: 12, carrot: 10, tomato: 8, pumpkin: 6 };
+    world.plantedTotal = 52;
+    world.wateredTotal = 74;
     world.seeds = { sunflower: 6, carrot: 5, tomato: 4, pumpkin: 3 };
     world.selected = 'pumpkin';
     const demo = [
@@ -114,13 +114,13 @@ export function applyShot(world, name) {
     world.state = 'festival';
     world.day = 12;
     world.season = 3;
-    world.coins = 342;
-    world.earned = 318;
-    world.harvestedTotal = 46;
-    world.harvested = { sunflower: 14, carrot: 13, tomato: 11, pumpkin: 8 };
-    world.plantedTotal = 58;
-    world.wateredTotal = 91;
-    world.weedsCleared = 7;
+    world.coins = 486;
+    world.earned = 462;
+    world.harvestedTotal = 58;
+    world.harvested = { sunflower: 18, carrot: 16, tomato: 14, pumpkin: 10 };
+    world.plantedTotal = 74;
+    world.wateredTotal = 118;
+    world.weedsCleared = 11;
     const demo = [
       [0, 0, 'pumpkin', 1], [1, 0, 'tomato', 0.8], [2, 0, 'carrot', 1], [3, 0, 'sunflower', 0.6], [4, 0, 'pumpkin', 0.4], [5, 0, 'tomato', 1],
       [0, 1, 'carrot', 0.7], [1, 1, 'sunflower', 1], [2, 1, 'pumpkin', 0.9], [3, 1, 'tomato', 0.5], [4, 1, 'carrot', 1], [5, 1, 'sunflower', 0.3],

@@ -312,7 +312,7 @@ function drawHud(ctx, world) {
   ctx.fillText(`◉ ${world.coins}`, pad, 34);
   ctx.fillStyle = COLORS.hudDim;
   ctx.font = 'bold 12px system-ui, sans-serif';
-  ctx.fillText(`DAY ${world.day} / ${TOTAL_DAYS}  •  EARNED ${world.earned}c`, pad, 52);
+  ctx.fillText(`DAY ${world.day} / ${TOTAL_DAYS}  •  EARNED ${world.earned}c  •  PLANTED ${world.plantedTotal}  •  WATERED ${world.wateredTotal}`, pad, 52);
 
   // --- Top-centre: season name ---
   const season = SEASONS[world.season];

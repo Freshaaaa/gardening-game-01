@@ -25,16 +25,16 @@ export const SEASON_NAMES = { spring: 'SPRING', summer: 'SUMMER', autumn: 'AUTUM
 export const SEASON_COLORS = { spring: '#7ddc8a', summer: '#ffd23d', autumn: '#ff9d2e', winter: '#9ecfff' };
 export const DAYS_PER_SEASON = 3;
 export const TOTAL_DAYS = 12;
-export const DAY_LENGTH = 75; // seconds per day
+export const DAY_LENGTH = 50; // seconds per day
 export const SEASON_BONUS = 1.5; // +50% coins when harvested in its season
 
 export const SOIL = {
-  dryPerDay: 40, // moisture lost each day end
+  dryPerDay: 30, // moisture lost each day end
   watered: 100, // moisture after watering
   growthNeeds: 1, // moisture > 0 to grow
 };
 
-export const WEED_CHANCE = 0.12; // per empty plot, per day end
+export const WEED_CHANCE = 0.08; // per empty plot, per day end
 
 export const GARDENER = {
   radius: 16,
